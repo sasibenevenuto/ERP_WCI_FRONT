@@ -3,7 +3,16 @@
 {
   "extends": "./tsconfig.json",
   "compilerOptions": {
-    "outDir": "./out-tsc/spec",
+    "paths": {
+      // add ./src from baseUrl
+      "@app/*": [
+        "./src/app/*"
+      ],
+      "@lib/*": [
+        "./src/lib/*"
+      ]
+    },
+    //"outDir": "./out-tsc/spec",
     "types": [
       "vitest/globals"
     ]
